@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@media(max-width: 768px){
+        body {
+  background: linear-gradient(to bottom, #00a6ff 0%, #ffffff 30%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo img {
+  width: 30vw;
+  height: auto;
+  margin-top: 5vh;
+  display: block;
+}
+
+
+.CarNoAr h1 {
+  color: #0094ff;
+  font-size: 4rem;
+  margin-top: 0.5vh;
+  font-weight: 700;
+  text-align: center;
+}
+
+
+.cadastro {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 4vw;
+  width: 85%;
+  max-width: 60vw;
+  margin-top: 3vh;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cadastro h1 {
+  font-size: 1.8rem;
+  color: #000;
+  text-align: center;
+  margin-bottom: 2vh;
+}
+
+
+.cadastro label {
+  width: 100%;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+  margin-bottom: 1vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cadastro input[type="email"],
+.cadastro input[type="password"] {
+  width: 100%;
+  padding: 1vh;
+  border: none;
+  border-radius: 10px;
+  background-color: #e6e6e6;
+  margin-top: 1vh;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.cadastro input[type="email"]:focus,
+.cadastro input[type="password"]:focus {
+  outline: none;
+  background-color: #f0f8ff;
+  box-shadow: 0 0 5px #0094ff;
+}
+
+
+.cadastro input[type="button"] {
+  width: 100%;
+  background-color: #0094ff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 2vh 2vw;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+
+.cadastro input[type="button"]:hover {
+  background-color: #0078d7;
+  transform: scale(1.03);
+}
+
+
+.cadastro a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.75rem;
+  margin-top: 1vh;
+  transition: 0.3s;
+}
+
+.cadastro a:hover {
+  color: #0094ff;
+  text-decoration: underline;
+}
+
+
+h2 {
+  font-size: 0.7rem;
+  color: #444;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 1vh;
+}
+
+}
